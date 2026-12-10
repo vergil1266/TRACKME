@@ -1,0 +1,42 @@
+# Build
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local test artifacts
+docs/db/
+docs/ui*.xml
+docs/s*.png
+docs/d*.png
+docs/e*.png
+docs/f*.png
+docs/g*.png
+docs/map_final*.png
+docs/travel_final.png
+docs/countries_final.png
+docs/history_final.png
+docs/settings_final.png
+
+# OS
+Thumbs.db
+.DS_Store
+
+dist/*-source.zip
+docs/*.png
+docs/*.xml
+
+
+assets-src/*.txt
+assets-src/*.zip
+assets-src/*.geojson
+
+
+dist/*.apk
+dist/*-source.zip
+
