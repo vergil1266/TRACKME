@@ -1,6 +1,6 @@
 # TRACKME
 
-**A private, offline movement tracker for Android â€” your life on one map, without a cloud.**
+**A private, offline movement tracker for Android” your life on one map, without a cloud.**
 
 TRACKME records where you have been, how far you walked, your speed, your steps and the countries
 you have visited. Everything is stored locally in a Room/SQLite database. The app has **no internet
@@ -12,8 +12,6 @@ Built for the **Samsung Galaxy A35**, runs on Android 8.0+ (API 26+).
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin)
 ![Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4)
 ![License](https://img.shields.io/badge/license-MIT-green)
-
-> Replace `OWNER` in the badge URL after publishing the repository.
 
 ---
 
@@ -49,7 +47,7 @@ Built for the **Samsung Galaxy A35**, runs on Android 8.0+ (API 26+).
 ### GPS plausibility
 - Rejects fixes with poor accuracy (> 60 m by default; 30/60/100 m selectable).
 - Drops impossible jumps (> 65 m/s), duplicate timestamps and stationary noise.
-- Speed records only from 8â€“15 second windows with accuracy â‰¤ 20 m and consistency checks.
+- Speed records only from 8-“15 second windows with accuracy 20 m and consistency checks.
 - Sprint record over a full 400 m; no single bad GPS sample can become a record.
 
 ### Interactive world map (fully offline)
@@ -63,7 +61,7 @@ Built for the **Samsung Galaxy A35**, runs on Android 8.0+ (API 26+).
 ### Fitness & movement statistics
 - Steps per day, total steps, kilometres, moving time, average speed, top speed.
 - Daily, weekly and monthly statistics; 7-day and 6-month charts; activity mix.
-- Configurable daily step goal (2,000â€“30,000).
+- Configurable daily step goal (2,000-30,000).
 
 ### Country statistics â€” â€œMy World Tourâ€
 - Offline country detection with point-in-polygon tests against bundled borders.
@@ -152,7 +150,7 @@ Use your own keystore before publishing.
 2. Complete onboarding and grant location, background location, activity recognition
    and notification permissions.
 3. For reliable screen-off tracking:
-   **Settings â†’ Battery â†’ Background usage limits â†’ TRACKME â†’ Unrestricted**.
+   **Settings -’ Battery -’ Background usage limits -’ TRACKME -’ Unrestricted**.
 4. Start/stop tracking with the switch in the app or the notification action.
 
 ## Demo data
@@ -183,8 +181,8 @@ data. It can be removed with â€œDelete all dataâ€.
 ## Data sources & licenses
 
 - **Natural Earth** 1:50m Admin-0 countries â€” public domain.
-- **GeoNames** `cities15000` â€” CC BY 4.0, https://www.geonames.org/
-- **Space Grotesk** â€” SIL Open Font License 1.1.
+- **GeoNames** `cities15000` ” CC BY 4.0, https://www.geonames.org/
+- **Space Grotesk** ” SIL Open Font License 1.1.
 - All other content: TRACKME contributors, MIT.
 
 ---
