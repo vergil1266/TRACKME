@@ -63,7 +63,7 @@ Built for the **Samsung Galaxy A35**, runs on Android 8.0+ (API 26+).
 - Daily, weekly and monthly statistics; 7-day and 6-month charts; activity mix.
 - Configurable daily step goal (2,000-30,000).
 
-### Country statistics â€” â€œMy World Tourâ€
+### Country statistics My World Tour
 - Offline country detection with point-in-polygon tests against bundled borders.
 - A country only counts after reliable fixes inside its borders; near borders at least
   three fixes over 60 seconds are required.
@@ -80,7 +80,7 @@ Built for the **Samsung Galaxy A35**, runs on Android 8.0+ (API 26+).
 - All days grouped by month, with distance, steps, time and average speed.
 - Day detail with map, all trips, countries/places and a jump into time travel.
 - Calendar of all recorded days; animated playback along the route with a moving marker,
-  timeline, play/pause, seek and 1Ã—/2Ã—/4Ã—/8Ã— speed.
+  timeline, play/pause, seek and 1—/2—/4—/8— speed.
 
 ### Language
 - **English is the default language.**
@@ -95,7 +95,7 @@ Built for the **Samsung Galaxy A35**, runs on Android 8.0+ (API 26+).
 - All data in Room/SQLite in the app-private storage; `allowBackup=false`.
 - JSON/GPX export to local files; sharing only through the Android share sheet.
 - GPX import from other apps.
-- â€œDelete all dataâ€ removes points, trips, days, countries, places and records.
+- Delete all data removes points, trips, days, countries, places and records.
 - Transparent tracking: status always visible in the notification and in the app.
 
 ---
